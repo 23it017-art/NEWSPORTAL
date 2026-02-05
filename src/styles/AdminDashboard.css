@@ -1,0 +1,86 @@
+.admin-dashboard-container {
+  display: flex;
+  height: 100vh;
+  background: #f5f5f5;
+  overflow: hidden;
+}
+
+.admin-content {
+  flex: 1;
+  overflow-y: auto;
+  background: white;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-size: 18px;
+  color: #666;
+  font-weight: 600;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+/* Scrollbar Styling */
+.admin-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.admin-content::-webkit-scrollbar-track {
+  background: #f5f5f5;
+}
+
+.admin-content::-webkit-scrollbar-thumb {
+  background: #ddd;
+  border-radius: 4px;
+}
+
+.admin-content::-webkit-scrollbar-thumb:hover {
+  background: #bbb;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .admin-dashboard-container {
+    flex-direction: column;
+  }
+
+  .admin-nav {
+    position: fixed !important;
+    left: 0;
+    top: 0;
+    width: 220px;
+    height: 100vh;
+    z-index: 1000;
+  }
+
+  .admin-content {
+    margin-left: 220px;
+    transition: margin-left 0.3s ease;
+  }
+
+  .admin-content.sidebar-hidden {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-dashboard-container {
+    height: auto;
+  }
+
+  .admin-nav {
+    width: 200px !important;
+  }
+
+  .admin-content {
+    margin-left: 200px;
+  }
+
+  .loading {
+    height: auto;
+    min-height: 100vh;
+  }
+}

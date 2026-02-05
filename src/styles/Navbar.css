@@ -1,0 +1,204 @@
+.navbar {
+  background-color: #333;
+  padding: 10px 0;
+}
+
+.navbar1 {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar1 h1 {
+  color: white;
+  font-size: 20px;
+  margin: 0;
+}
+
+.nav2 {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #667eea;
+}
+
+.login-link {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.login-link:hover {
+  color: white;
+  opacity: 0.9;
+}
+
+.profile-link {
+  background: rgba(102, 126, 234, 0.3);
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  border: 1px solid #667eea;
+}
+
+.profile-link:hover {
+  background: #667eea;
+  color: white;
+}
+
+.user-menu {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.user-badge {
+  color: white;
+  background: rgba(102, 126, 234, 0.3);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.logout-link {
+  color: white;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  border: none;
+  padding: 8px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.logout-link:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+.admin-panel-link {
+  color: white;
+  background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.admin-panel-link:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(255, 165, 0, 0.4);
+}
+
+@media (max-width: 1024px) {
+  .nav2 {
+    gap: 20px;
+  }
+
+  .nav-link {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav2 {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .nav-link {
+    font-size: 13px;
+  }
+
+  .user-menu {
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .login-link,
+  .profile-link {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .logout-link {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .admin-panel-link {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar1 {
+    width: 95%;
+  }
+
+  .navbar1 h1 {
+    font-size: 16px;
+  }
+
+  .nav2 {
+    gap: 8px;
+    justify-content: space-around;
+  }
+
+  .nav-link {
+    font-size: 11px;
+  }
+
+  .user-menu {
+    gap: 6px;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .user-badge {
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+
+  .login-link,
+  .profile-link {
+    padding: 5px 10px;
+    font-size: 11px;
+  }
+
+  .logout-link {
+    padding: 5px 10px;
+    font-size: 11px;
+  }
+
+  .admin-panel-link {
+    padding: 5px 10px;
+    font-size: 11px;
+  }
+}
+
